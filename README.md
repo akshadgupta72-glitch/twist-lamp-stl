@@ -2,7 +2,9 @@
 
 A reference-inspired table lamp with a twisted base, textured shade, replaceable holder insert and twist-off bottom cover. All STL dimensions are in **millimetres**. Import at **100% scale**. Approximate assembled size: **204 mm wide × 285 mm tall**.
 
-![Lamp CAD preview](preview/lamp_design.png)
+![Lamp colour preview: black twisted base with a soft white shade](preview/lamp_black_base.png)
+
+Print the base and bottom cover in **black**, and the shade in **white or natural translucent filament**. STL files contain geometry; choose the filament colours in your slicer.
 
 ## Main lamp parts
 

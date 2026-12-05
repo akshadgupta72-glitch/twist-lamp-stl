@@ -2,7 +2,7 @@ TWIST LAMP — REFERENCE-INSPIRED PRINTABLE PROTOTYPE
 Units: millimetres. Import STL at 100% scale.
 
 WHAT TO PRINT
-01_twisted_base.stl          1, terracotta PETG
+01_twisted_base.stl          1, black PETG
 02_textured_shade.stl        1, natural/translucent PETG
 03_carrier_E27_42p2mm.stl    1, PETG (default)
 05_bottom_twist_cover.stl   1, PETG
