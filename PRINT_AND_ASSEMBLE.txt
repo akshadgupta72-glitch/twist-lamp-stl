@@ -1,0 +1,133 @@
+TWIST LAMP — REFERENCE-INSPIRED PRINTABLE PROTOTYPE
+Units: millimetres. Import STL at 100% scale.
+
+WHAT TO PRINT
+01_twisted_base.stl          1, terracotta PETG
+02_textured_shade.stl        1, natural/translucent PETG
+03_carrier_E27_42p2mm.stl    1, PETG (default)
+05_bottom_twist_cover.stl   1, PETG
+04_carrier_E14_29p2mm.stl    optional replacement for 03; never stack both
+
+Size: approximately 204 mm maximum shade width x 285 mm assembled height.
+Shade is 170 mm high, with an open top approximately 170 mm across internally.
+Base maximum width approximately 131 mm. A 220 x 220 x 200 mm printer can
+accommodate each part separately; verify the usable build area in your slicer.
+Do not scale the model to alter bulb size: that also changes every mating fit.
+
+SCREW-FREE MECHANICAL ASSEMBLY
+The shade has three internal bayonet tracks. Push it over the base collar with
+the three lugs aligned to the three slot entrances, then rotate it 30 degrees
+COUNTERCLOCKWISE when viewed from above. It stops at the ends of the tracks.
+Lift slightly and reverse the rotation to remove. This is a retained twist fit,
+not an automatic spring latch; do not carry the lamp by its shade.
+The holder carrier has three keys and seats on the base's internal ledge.
+The shade's upper collar lip captures it with 0.4 mm nominal axial clearance.
+The bottom cover uses another three-tab bayonet: turn it 25 degrees
+clockwise from the aligned insertion position, viewed from above.
+The two purchased holder shade rings are tightened by hand. There are no
+separate fastening screws, glue, or printed electrical/socket threads.
+
+BUY THE HOLDER BEFORE PRINTING THE FULL LAMP
+Default: a factory-prewired, insulated E27 lamp-holder cord set with a plug,
+inline switch, integral cord grip/strain relief and TWO compatible shade rings.
+Its suitability must be specified by the supplier for mounting in a table lamp.
+E27 names the bulb connection, not the outside mounting size. Check these
+actual dimensions; not every E27 holder fits:
+ - Mounting barrel: nominal 40 mm; measured maximum 41.6 mm.
+ - Carrier hole: 42.2 mm; printed plate thickness: 4 mm.
+ - Retaining rings/shoulder: 48–60 mm outside diameter.
+ - Threaded clamping length must suit the 4 mm plate plus the supplied rings;
+   aim for at least 24 mm usable barrel, and confirm with the supplier.
+ - Holder body below the carrier: maximum 60 mm diameter x 75 mm long.
+ - Holder opening above the carrier: no more than 25 mm for the stated bulb
+   envelope; verify the complete socket + bulb stack before use.
+ - Cord: 4–6 mm outside diameter, or equivalent insulated flat cord that fits
+   freely within the 8 x 8 mm exit. Exit is a guide, NOT a strain relief.
+
+E14 alternative: use 04 instead of 03, with a measured mounting barrel no larger
+than 28.6 mm through the 29.2 mm hole. Retaining rings/shoulder must be 35–60 mm
+outside diameter and suit a 4 mm mounting plate. Same body/cord limits apply.
+Do not fit B22, GU10 or a bare socket by forcing it into either insert.
+
+Why a 42.2 mm mounting hole? The manufacturer examples below use an outside
+E27 shade-ring thread of 40 mm (not the bulb's 27 mm designation). The extra
+space allows an easy mounting-barrel slip fit. The model does not print this
+thread or assume all holders share it.
+Reference: https://www.lampholders.eu/en-us/shade-ring-for-lampholder-e27-and-e26-in-thermosetting/
+Reference: https://www.arditi.de/wp-content/uploads/2022/09/Arditi_CAT_Gen_2015-EN.pdf
+
+BULB SPACE AND HEAT
+Designed envelope: small/medium LED bulb, maximum 60 mm diameter and 110 mm
+overall bulb length. The bulb may project no more than 135 mm above the
+carrier's top face (133 mm above the table). Shade top is at 285 mm.
+A smaller E27 golf-ball bulb can be used without changing the holder insert.
+An E14 bulb requires its own E14 holder and the alternative insert.
+Choose a low-power LED; 3–5 W is the intended prototype starting range, NOT a
+tested or certified wattage rating. No incandescent or halogen bulbs.
+LED bases can still become hot. This print has not undergone thermal,
+electrical, flammability, fatigue or tip-over testing. Check actual operating
+temperatures against your filament maker's continuous-use data before regular
+use; printed plastic must not soften or contact the bulb. PETG itself does
+not establish that a lamp is safe. Keep top and bottom air openings clear.
+For first tests supervise operation on a clear surface. Use the commercial
+cord set with all terminals enclosed; if assembly needs electrical rewiring,
+have an electrician do it. Do not splice loose mains wires inside the print.
+
+PRINT SETTINGS — STARTING POINT
+0.4 mm nozzle; 0.16–0.20 mm layer height; normal slicing, NOT vase mode.
+Shade: modelled ~1.22–1.38 mm radial wall, 3 wall lines if your slicer permits,
+0% infill in the thin wall; the central collar/spokes remain solid as modelled.
+Base and bottom cover: 4 walls, 5 top/bottom layers, 15–20% gyroid infill.
+Carrier: 4 walls, 100% infill. PETG for the mechanical fittings.
+Orient every STL exactly as supplied: flat bottom at Z=0, upright.
+Shade: supports are needed under the inward central retaining lip at Z=18.4.
+Use carefully limited support painting inside the CENTRAL COLLAR ONLY,
+including track roofs if your printer cannot bridge those small gaps. Remove
+it through the bottom opening. Keep supports away from the thin shade wall.
+Base: the large decorative upper shoulder may need light support depending on
+cooling; inspect your slicer's overhang preview. The internal seat uses a
+sloping underside. Tiny bayonet roofs can be bridged or locally supported.
+Cover/carriers: no support normally required. Add a brim only if needed and
+remove it completely from the mating edges. Deburr all cord-contact edges.
+
+FIT CLEARANCES
+The shade sleeve has 0.4 mm nominal radial clearance, and the twist tracks
+have 1.0 mm total axial clearance. Check that support material and elephant
+foot do not obstruct the mating edges. Exact fit depends on your printer.
+No test coupons are included in this repository.
+
+ASSEMBLY ORDER — WITH THE CORD UNPLUGGED
+1. Remove the holder's upper shade ring. Mount the appropriate carrier between
+   the holder's supplied lower shoulder/ring and upper ring, hand-tight only.
+   The entire holder, all terminals and its cord grip stay factory enclosed.
+2. With bottom cover removed, lower the socket/insert into the base from above.
+   Drop the small plug down the large bottom opening if it passes; otherwise
+   feed the enclosed holder up through that opening before seating the carrier.
+   Never disassemble a molded plug. Align the carrier keys with the three
+   top notches and seat it flat at Z=129–133.
+3. Route the insulated cord down the hollow base, then out through the open
+   bottom-side notch. Leave a relaxed bend and retain the factory strain relief.
+4. Insert and twist the bottom cover. Keep the broad cover opening facing the
+   cord exit throughout its rotation. Check that no cord is pinched and the
+   bottom sits flat. The cover vents must remain open. Do not add loose ballast.
+5. With no bulb fitted, lower the shade, align its three entrances with the
+   base's lugs, and rotate 30 degrees counterclockwise to the mechanical stop.
+   The top lip now captures the carrier. Do not overtighten or force it.
+6. Insert the LED bulb through the open shade top. Hold the socket securely
+   during bulb tightening. Check all clearances, stability and temperatures.
+   A prewired cord set with inline switch controls the assembled lamp.
+
+LIMITS OF THIS DELIVERY
+All STL parts are checked as closed meshes with consistent face winding and
+one connected solid. Nominal assembled intersections are checked in software;
+see geometry_report.json and fit_report.json. These checks do not replace
+checking physical fit or validating the actual purchased holder and bulb.
+STL cannot encode a physical snap-fit guarantee, filament choice or print
+settings. This is a dimensioned prototype, not a certified electrical fixture.
+The purchased bulb, holder, rings, cord and plug shown in previews are
+illustrative only and are not included in printable geometry.
+
+EDITABLE SOURCE
+build_lamp.py is the editable source (Python 3, numpy, trimesh, scipy,
+manifold3d). Change dimensions there and regenerate. render_lamp.py renders
+the exported STL geometry in Blender. Colours are suggestions only.

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "stl/01_twisted_base.stl",
+    "bytes": 32130984,
+    "sha256": "a4c439c6115ba2e8a45d14b18ad4255f729c01b2e38dd25a2d4181f45282f17a",
+    "triangles": 642618
+  },
+  {
+    "file": "stl/02_textured_shade.stl",
+    "bytes": 49276484,
+    "sha256": "f856c3f7f237c89956a9a9047fc1ded2119e80ac8862f6fc37d1c590cb166231",
+    "triangles": 985528
+  },
+  {
+    "file": "stl/03_carrier_E27_42p2mm.stl",
+    "bytes": 78484,
+    "sha256": "cdc9f83282bb4bdf5f008d66d58dc7d1077a7976677c62b0859a6514cae8264d",
+    "triangles": 1568
+  },
+  {
+    "file": "stl/04_carrier_E14_29p2mm.stl",
+    "bytes": 78484,
+    "sha256": "cfa4a6d9dbc6caa61b212687b9749c1a89448065b81e5cf8c240b20752f76226",
+    "triangles": 1568
+  },
+  {
+    "file": "stl/05_bottom_twist_cover.stl",
+    "bytes": 874584,
+    "sha256": "29934144a86523e709651b231f2960f67a03b0cbe6747aada9dbbd828388d802",
+    "triangles": 17490
+  },
+  {
+    "file": "recovery/Base_Upper_Section_after_L773_Z98mm.stl",
+    "bytes": 4079484,
+    "sha256": "ee5a73bace8e747a1cd4998bb5b38b30d23d113c635a79ada7ec69578cc263ca",
+    "triangles": 81588
+  }
+]
